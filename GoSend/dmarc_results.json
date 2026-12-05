@@ -1,0 +1,37 @@
+[
+  {
+    "domain": "agency.gov",
+    "raw": "",
+    "p": "missing",
+    "sp": null,
+    "verdict": "spoofable"
+  },
+  {
+    "domain": "gmail.com",
+    "raw": "\"v=DMARC1; p=none; sp=quarantine; rua=mailto:mailauth-reports@google.com\"",
+    "p": "none",
+    "sp": "quarantine",
+    "verdict": "spoofable"
+  },
+  {
+    "domain": "outlook.com",
+    "raw": "\"v=DMARC1; p=none; sp=quarantine; pct=100; rua=mailto:rua@dmarc.microsoft; ruf=mailto:ruf@dmarc.microsoft; fo=1\"",
+    "p": "none",
+    "sp": "quarantine",
+    "verdict": "spoofable"
+  },
+  {
+    "domain": "someoldbusiness.com",
+    "raw": "",
+    "p": "missing",
+    "sp": null,
+    "verdict": "spoofable"
+  },
+  {
+    "domain": "marketingfirm.example",
+    "raw": "",
+    "p": "missing",
+    "sp": null,
+    "verdict": "spoofable"
+  }
+]
